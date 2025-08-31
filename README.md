@@ -6,6 +6,9 @@ Finding reviewers for contributors' PRs on open source projects can often be dif
 
 Code Review Agent for Rocket.Chat solves that exact problem, the bottleneck of delayed code reviews. In most open source org teams, pull requests by new contributors sit idle for too long because it's not always clear who is the best person to review them, there is no clear ownership.
 
+## 🛠️ Pipeline
+<img width="1030" height="586" alt="image" src="https://github.com/user-attachments/assets/b4becace-2b3f-4bec-81ba-5a460ec185cd" />
+
 ## 🚢 Deliverables
 
 The following are the deliverables of this project:
@@ -19,7 +22,7 @@ The following are the deliverables of this project:
 
 ## 📺 Demo
 
-https://dub.sh/CodeReviewAgentDemo
+https://www.youtube.com/watch?v=WxWmcqaqkbo
 
 ## 🚀 Contributions
 
